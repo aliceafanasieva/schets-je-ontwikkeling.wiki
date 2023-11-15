@@ -3,7 +3,7 @@ Ik ga een tekening (praatplaat) maken in de vorm van een metafoor die laat zien 
 
 
 ## Aanpak 
-* [Verzamelen van informatie](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Verzamelen-van-informatie)
-* [Structureren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Structureren)
-* [Divergeren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Divergeren)
-* [Convergeren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Convergeren)
+1. [Verzamelen van informatie](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Verzamelen-van-informatie)
+2. [Structureren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Structureren)
+3. [Divergeren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Divergeren)
+4. [Convergeren](https://github.com/aliceafanasieva/schets-je-ontwikkeling/wiki/Convergeren)
