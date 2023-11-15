@@ -1,1 +1,1 @@
-_
+<img width="1035" alt="image" src="https://github.com/aliceafanasieva/schets-je-ontwikkeling/assets/66431299/f8caa690-3644-4cda-a20c-613604391f26">
