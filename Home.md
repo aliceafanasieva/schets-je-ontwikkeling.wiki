@@ -3,6 +3,10 @@ Ik ga een tekening (praatplaat) maken in de vorm van een metafoor die laat zien 
 
 
 # Verzamelen van informatie
+-
 # Structureren
+-
 # Divergeren
+-
 # Convergeren
+-
